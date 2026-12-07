@@ -59,4 +59,4 @@ Evidence shows:
 1. Determine if the recipient opened the email attachment.  
 2. Escalate this Investigation to an incident.  
 3. Scan email for malware, and quarantine email if necessary.  
-4. Search within the organization for other recipients from this email from the sender.  
+4. Search within the organization for other recipients of this email.  
