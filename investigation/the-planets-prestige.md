@@ -23,39 +23,39 @@ A hex editor revealed the file’s signature was not PDF but a zipped folder. Th
 The excel file contained a cell with a base64 encoding of the location which the threat actor wished to provide. Files within the folder also contained metadata with the Author's name who is assumed to be the threat actor because their last name matches a pattern in the reply-to email address. 
 
 ### Who   
-Recipient: themajoronearth@gmail.com 
-Spoofed sender email address: billjobs@microapple.com 
-Threat actor email from Reply-To field: negeja3921@pashter.com
-Threat actor name from metadata: Pestero Negeja
+Recipient: themajoronearth@gmail.com  
+Spoofed sender email address: billjobs@microapple.com   
+Threat actor email from Reply-To field: negeja3921@pashter.com  
+Threat actor name from metadata: Pestero Negeja  
 
 ### What  
-- An email sent to TheArmyMajorOnEarth.
-- Extortion messaging in the body of the email. 
-- Attachment with metadata clue to threat actor’s real name.
-- Attachment with encoded message to location of the captives.
+- An email sent to TheArmyMajorOnEarth.  
+- Extortion messaging in the body of the email.   
+- Attachment with metadata clue to threat actor’s real name.  
+- Attachment with encoded message to location of the captives. 
 
 ### When    
 Email received at Mon, 25 Jan 2021 22:41:18 -0800 (PST)
 
 ### Where  
-Sent from email service emkei.cz 
-Received by email service mx.google.com
-Received-SPF - fail 
-Authentication-Results - fail
-Delivered-To address - themajoronearth@gmail.com
+Sent from email service emkei.cz   
+Received by email service mx.google.com  
+Received-SPF - fail   
+Authentication-Results - fail  
+Delivered-To address - themajoronearth@gmail.com  
 
 ### Why  
-The intention was for the threat actor to gather 1 Billion CoCanDs of currency in exchange for the kidnapped CoCanDian citizens.
+The intention was for the threat actor to gather 1 Billion CoCanDs of currency in exchange for the kidnapped CoCanDian citizens.  
 
 ### How  
 Evidence shows:
-- The threat actor sent an email message using the email spoofing service emkei.cz.
-- The email had an attachment appearing to be a PDF but was actually a ZIP.
-- Files that were in the extracted folder contained base64 formatted text that revealed the captive’s location.
-- Metadata from the files revealed the actual name of the threat actor.
+- The threat actor sent an email message using the email spoofing service emkei.cz.  
+- The email had an attachment appearing to be a PDF but was actually a ZIP.  
+- Files that were in the extracted folder contained base64 formatted text that revealed the captive’s location.  
+- Metadata from the files revealed the actual name of the threat actor.  
 
 ### Recommendations  
-- Determine if the recipient opened the email attachment.
-- Escalate this Investigation to an incident.
-- Scan email for malware, and quarantine email if necessary.
-- Search within the organization for other recipients from this email from the sender.
+- Determine if the recipient opened the email attachment.  
+- Escalate this Investigation to an incident.  
+- Scan email for malware, and quarantine email if necessary.  
+- Search within the organization for other recipients from this email from the sender.  
