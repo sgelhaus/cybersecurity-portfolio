@@ -4,8 +4,8 @@
 
 ### Findings  
 1. The Army Major On Earth received an email message. 
-2. Sender email and reply-to email are different which potentially may be an attempt to conceal the true sender’s identity. 
-3. SPF failure was found logged in the .eml file which indicates the sender attempted to impersonate sending from an email server that they were not authorized to send from.
+2. Sender email and reply-to email are different which may be an attempt to conceal the true sender’s identity. 
+3. SPF failure was found logged in the .eml file which needs investigation.
 4. Email message, ‘Don't Trust Your Eyes’ might indicate a puzzle hiding more information from the email that is not yet obvious.
 5. Attachment using the PDF file type which needs further investigation
 
@@ -18,10 +18,10 @@ When the receiver’s email service, Google received the email, it ran a SPF aut
 
 In this case the sending server's IP address was not authorized by the domain's SPF policy. Then Google marked the SPF authentication result as a fail recorded in the headers. 
 Know that this SPF failure does not immediately mean a malicious sender because even legitimate emails can have SPF failures due to configuration issues.
-Examining the message in  the email gave clues to reconsider that the PDF may not be as it seems. After converting the base64 to Hex of the attachment, 
+Examining the message in  the email gave clues to reconsider that the PDF may not be as it seems. After converting the base64 to Hex of the attachment. 
 
 A hex editor revealed the file’s signature was not PDF but a zipped folder. The file extension was changed to match the .ZIP extension. The folder unzipped to show three files. 
-The excel file contained a cell with a base64 encoding of the location which the threat actor wished to provide. Files within the folder also contained metadata with the Author's name who is assumed to be the threat actor because their last name matches a pattern in the reply-to email address. 
+The excel file contained a cell with a base64 encoding of the location which the threat actor wished to provide. Files within the folder also contained metadata with the author's name who is assumed to be the threat actor because their last name matches a pattern in the reply-to email address. 
 
 ### Who   
 1. Recipient: themajoronearth@gmail.com  
