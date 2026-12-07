@@ -51,7 +51,7 @@ The intention was for the threat actor to gather 1 Billion CoCanDs of currency i
 Evidence shows:
 - The threat actor sent an email message using the email spoofing service emkei.cz.
 - The email had an attachment appearing to be a PDF but was actually a ZIP.
-- Files that were in the extracted folder contained bas64 formatted text that revealed the captive’s location.
+- Files that were in the extracted folder contained base64 formatted text that revealed the captive’s location.
 - Metadata from the files revealed the actual name of the threat actor.
 
 ### Recommendations  
