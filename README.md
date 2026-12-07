@@ -4,4 +4,4 @@ Welcome to my cybersecurity portfolio! This repository showcases my hands-on lea
 
 | Name | Description | Skills |
 |---|---|---|
-| The Planet's Prestige | Investigation of a popular Blue Team Labs Online CTF. | email header analysis, base64 decoding, incident reporting |
+| The Planet's Prestige | Investigation of a retired Blue Team Labs Online CTF. | email header analysis, SPF authentication, base64 decoding, incident reporting |
