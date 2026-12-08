@@ -49,7 +49,7 @@ docker create \
 |---|---|
 | 8000 | web interface |
 | 8088 | HTTP Event Collector receives log (optional) | 
-| 9997 | Splunk receiving port for forwarded logs when using universal forwarders |
+| 9997 | Splunk receiving port for forwarded logs when using universal forwarders (optional) |
 
 Choose a passowrd long and complex enough to meet complexity requirements.
 
