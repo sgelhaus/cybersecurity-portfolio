@@ -33,10 +33,11 @@ Make sure this is checked: Use Rosetta for x86_64/arm64 emulation on Apple Silic
 docker pull --platform linux/amd64 splunk/splunk:latest
 ```
 
-### Instantiate the image as a container
+### Run
+Instantiate and run the image as a container.
 
 ```
-docker create \      
+docker run \
   --platform linux/amd64 \
   --name splunk \
   -p 8000:8000 \
@@ -63,11 +64,8 @@ This emulation portion command, tells docker to run image using the x86-64 archi
 --platform linux/amd64
 ```
 
-### Run container 
+### View Splunk   
 
-```
-docker start splunk
-```
 View Splunk running by opening web browser to address
 
 http://localhost:8000/
