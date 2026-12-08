@@ -1,5 +1,21 @@
 # Install Universal Forwarder
+### Goal  
 
+1. Install Splunk Universal Forwarder on the Debian 13 virtual machine.
+2. Configure the forwarder to collect system and security logs.
+3. Configure log forwarding to the Splunk Enterprise indexer.
+4. Deploy the components in a fully virtualized and containerized environment.
+
+### Diagram
+```mermaid
+flowchart TB
+    subgraph MAC["Host - macOS"]
+        direction LR
+        DOCKER["Splunk Enterprise in Docker container<br/>Splunk Indexer and Search Head"]
+        VM["Debian 13 VM<br/>Splunk Universal Forwarder"]
+        VM -->|"Forwarded Logs"| DOCKER
+    end
+```
 ### Setup
 Debian 13 VM
 Visit splunk.com and login to find the universal forwarder download. 
