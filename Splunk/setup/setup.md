@@ -48,7 +48,7 @@ docker create \
 | Port | Purpose |
 |---|---|
 | 8000 | web interface |
-| 8088 | HTTP Event Collector (HEC) receives log/event data (optional) | 
+| 8088 | HTTP Event Collector receives log (optional) | 
 | 9997 | Splunk receiving port for forwarded logs when using universal forwarders |
 
 Choose a passowrd long and complex enough to meet complexity requirements.
