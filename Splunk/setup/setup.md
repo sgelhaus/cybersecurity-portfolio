@@ -5,6 +5,9 @@ Problem: Splunk Enterprise does not offer an ARM64 build for Apple Silicon compu
 Workaround: The official Splunk docker image supports x86-64 which can be run on Apple Silicon using emulation. 
 
 ### Setup
+macOS 27.2.1  
+Docker Desktop Version 4.100.1  
+Engine: 29.9.3  
 
 Docker > Settings > General
 
