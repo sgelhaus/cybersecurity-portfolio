@@ -1,4 +1,4 @@
-# The Planet's Prestige - Forensic Investigation  
+# The Planet's Prestige - Phishing    
 ## Ransom Email and Attachment Report  
 *Note this is a fictional demonstration from blueteamlabs.online* 
 
@@ -7,7 +7,7 @@
 2. Sender email and reply-to email are different which may be an attempt to conceal the true sender’s identity. 
 3. SPF failure was found logged in the .eml file which needs investigation.
 4. Email message, ‘Don't Trust Your Eyes’ might indicate a puzzle hiding more information from the email that is not yet obvious.
-5. Attachment using the PDF file type which needs further investigation
+5. Attachment using the PDF file type which needs further investigation.
 
 ### Investigation Summary  
 The email’s sender and reply-to address are not matching, which can be an artifact of the spoofing email service called emkei.cz.
