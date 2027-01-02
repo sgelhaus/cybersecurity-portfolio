@@ -65,7 +65,7 @@ Looking beyond the time frame of gobuster activity, another pattern emerges. A r
 Click on one of those POSTs in the view, scroll to HTTP and view the User-Agent. It says sqlmap. SQLmap is a penetration testing tool that finds sql injection vulnerabilities.  
 
 __Question__  
-Two more tools were used to perform reconnaissance against open ports, what were they?
+Two more tools were used to perform reconnaissance against open ports, what were they?  
 __Answer__  
 gobuster 3.0.1, sqlmap 1.4.7  
 
@@ -80,7 +80,7 @@ Scroll to the bottom past the sqlmap traffic from before.
 Click the last frame to show the HTTP Referer. Referer will tell where the user traffic was coming from when they accessed the shown web resource. This means the traffic came from the editprofile.php file on 10.251.96.5 on the victim device.  
 
 __Question__  
-What is the name of the php file through which the attacker uploaded a web shell?
+What is the name of the php file through which the attacker uploaded a web shell?  
 __Answer__  
 editprofile.php    
 
@@ -89,12 +89,12 @@ View the following: Content-Disposition: form-data; name="fileToUpload"; filenam
 The php file where these commands were attached to was dbfunctions.php.  
 
 __Question__   
-What is the name of the web shell that the attacker uploaded?
+What is the name of the web shell that the attacker uploaded?  
 __Answer__  
 dbfunctions.php  
 
 __Question__  
-What is the parameter used in the web shell for executing commands?
+What is the parameter used in the web shell for executing commands?  
 __Answer__
 The query parameter attached to the GET request was cmd.
 
