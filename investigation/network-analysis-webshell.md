@@ -9,7 +9,7 @@ https://blueteamlabs.online/home/challenge/network-analysis-web-shell-d4d3a2821b
 an internal private IP began scanning another internal system. Can you investigate 
 and determine if this activity is malicious or not?* 
 
-## Findings
+## Question and Answer    
 
 In a typical TCP three-way handshake a host will begin communication by sending a segment with the SYN (synchronization) flag set. If the server is listening on that port the server will respond with a segment with the SYN and ACK (acknowledgment) flags set. The client responds back with a segment with only the ACK flag set. 
 
