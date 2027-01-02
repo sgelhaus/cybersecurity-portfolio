@@ -1,5 +1,5 @@
 # Investigation  
-# Network Analysis - Webshell  
+# Network Analysis - Web Shell  
 
 A retired Blue Team Lab Online challenge at 
 https://blueteamlabs.online/home/challenge/network-analysis-web-shell-d4d3a2821b
